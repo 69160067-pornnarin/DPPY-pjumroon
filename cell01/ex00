@@ -1,1 +1,6 @@
 
+first_name = "Pornnarin"
+last_name = "Jumroon"
+
+print(first_name)
+print(last_name)
