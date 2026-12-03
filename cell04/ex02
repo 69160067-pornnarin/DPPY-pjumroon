@@ -1,0 +1,22 @@
+
+
+# Ask the user for two numbers
+num1 = float(input("Give me the first number: "))
+num2 = float(input("Give me the second number: "))
+
+print("Thank you!")
+
+# Addition
+print(f"{num1:g} + {num2:g} = {num1 + num2:g}")
+
+# Subtraction
+print(f"{num1:g} - {num2:g} = {num1 - num2:g}")
+
+# Division
+if num2 != 0:
+    print(f"{num1:g} / {num2:g} = {num1 / num2:g}")
+else:
+    print("Cannot divide by zero")
+
+# Multiplication
+print(f"{num1:g} * {num2:g} = {num1 * num2:g}")
